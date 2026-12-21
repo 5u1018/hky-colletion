@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">创作自述 2026 — 文档封面</title>
+  <desc id="desc">深蓝黑色背景上，米白色的“自述”大字与一轮橘红色圆日。</desc>
+  <defs>
+    <linearGradient id="st-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#263244"/>
+      <stop offset="0.6" stop-color="#1B2432"/>
+      <stop offset="1" stop-color="#131A24"/>
+    </linearGradient>
+    <radialGradient id="st-sun" cx="0.38" cy="0.34" r="0.72">
+      <stop offset="0" stop-color="#F1A36F"/>
+      <stop offset="0.55" stop-color="#DD6A45"/>
+      <stop offset="1" stop-color="#B9422C"/>
+    </radialGradient>
+    <filter id="st-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="3" seed="13" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+    </filter>
+    <filter id="st-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#st-bg)"/>
+
+  <!-- fine rules -->
+  <g stroke="#EFE6D6" stroke-width="1" opacity="0.16">
+    <line x1="104" y1="150" x2="1496" y2="150"/>
+    <line x1="104" y1="1048" x2="1496" y2="1048"/>
+    <line x1="104" y1="150" x2="104" y2="1048"/>
+    <line x1="1496" y1="150" x2="1496" y2="1048"/>
+  </g>
+
+  <!-- sun -->
+  <circle cx="1208" cy="470" r="300" fill="#D95534" opacity="0.32" filter="url(#st-blur)"/>
+  <circle cx="1208" cy="470" r="236" fill="url(#st-sun)"/>
+  <path d="M972 470 A236 236 0 0 0 1444 470 Z" fill="#8E2D20" opacity="0.34"/>
+  <g stroke="#F5E9D8" stroke-width="2" opacity="0.3">
+    <line x1="1010" y1="592" x2="1406" y2="592"/>
+    <line x1="1036" y1="654" x2="1380" y2="654"/>
+    <line x1="1076" y1="704" x2="1340" y2="704"/>
+  </g>
+
+  <!-- typography -->
+  <g font-family="'Noto Serif SC', 'Songti SC', SimSun, Georgia, serif">
+    <text x="104" y="122" fill="#EFE6D6" font-size="23" letter-spacing="5" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.8">ARTIST STATEMENT — 2026</text>
+    <text x="1496" y="122" text-anchor="end" fill="#EFE6D6" font-size="23" letter-spacing="5" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.8">DOCUMENT 02</text>
+
+    <text x="86" y="646" fill="#F3EBDD" font-size="330" font-weight="600" letter-spacing="22">自述</text>
+    <text x="108" y="730" fill="#F3EBDD" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="62" opacity="0.9">Notes on Practice</text>
+
+    <text x="108" y="850" fill="#EFE6D6" font-size="33" letter-spacing="2" opacity="0.86">我收集光线、片段与偶然，</text>
+    <text x="108" y="902" fill="#EFE6D6" font-size="33" letter-spacing="2" opacity="0.86">再把它们整理成可以被看见的东西。</text>
+
+    <text x="108" y="1116" fill="#EFE6D6" font-size="21" letter-spacing="4" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.66">黄可怡 / HUANG KEYI / 2026</text>
+    <text x="1496" y="1116" text-anchor="end" fill="#EFE6D6" font-size="21" letter-spacing="4" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.66">PDF / 03 PAGES</text>
+  </g>
+
+  <rect width="1600" height="1200" filter="url(#st-grain)" opacity="0.16" style="mix-blend-mode:overlay"/>
+</svg>

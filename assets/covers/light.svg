@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">光的形状 — 图像作品封面</title>
+  <desc id="desc">米色建筑空间里，一束斜光穿过拱门，落在一个白色球体上。</desc>
+  <defs>
+    <linearGradient id="l-wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8DFD1"/>
+      <stop offset="1" stop-color="#D3C5B1"/>
+    </linearGradient>
+    <linearGradient id="l-beam" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#FFF9EC" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#F4E3C8" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="l-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFAF99"/>
+      <stop offset="1" stop-color="#A9967F"/>
+    </linearGradient>
+    <radialGradient id="l-ball" cx="0.35" cy="0.3" r="0.78">
+      <stop offset="0" stop-color="#FFFDF7"/>
+      <stop offset="0.55" stop-color="#F0E6D6"/>
+      <stop offset="1" stop-color="#B8A590"/>
+    </radialGradient>
+    <linearGradient id="l-arch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#221D19"/>
+      <stop offset="1" stop-color="#4B3D31"/>
+    </linearGradient>
+    <linearGradient id="l-shadow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4D3C2E" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#4D3C2E" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="l-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="l-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="3" seed="11" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#l-wall)"/>
+
+  <!-- wall seams -->
+  <g stroke="#B8A893" stroke-width="1.5" opacity="0.6">
+    <line x1="0" y1="208" x2="1600" y2="208"/>
+    <line x1="0" y1="910" x2="1600" y2="910"/>
+    <line x1="930" y1="0" x2="930" y2="910"/>
+    <line x1="660" y1="208" x2="660" y2="910"/>
+  </g>
+
+  <!-- diagonal light -->
+  <polygon points="980,0 1510,0 1090,1200 470,1200" fill="url(#l-beam)" opacity="0.9"/>
+  <polygon points="1130,0 1235,0 720,1200 610,1200" fill="#FFF9EE" opacity="0.36"/>
+
+  <!-- arch -->
+  <path d="M1000 985 L1000 520 A228 228 0 0 1 1456 520 L1456 985 Z" fill="url(#l-arch)"/>
+  <path d="M1042 985 L1042 524 A186 186 0 0 1 1414 524 L1414 985 Z" fill="#1C1713" opacity="0.55"/>
+  <path d="M1000 520 A228 228 0 0 1 1456 520" fill="none" stroke="#F7ECDB" stroke-width="12" opacity="0.62"/>
+  <!-- light pooling inside the arch -->
+  <ellipse cx="1218" cy="990" rx="196" ry="42" fill="#F4DDBE" opacity="0.75" filter="url(#l-blur)"/>
+
+  <!-- floor -->
+  <rect x="0" y="985" width="1600" height="215" fill="url(#l-floor)"/>
+  <line x1="0" y1="985" x2="1600" y2="985" stroke="#8F7D68" stroke-width="2" opacity="0.65"/>
+
+  <!-- sphere shadow -->
+  <polygon points="760,980 1380,1110 1380,1185 720,1185" fill="url(#l-shadow)" filter="url(#l-blur)"/>
+  <ellipse cx="704" cy="990" rx="180" ry="30" fill="#3E3025" opacity="0.28" filter="url(#l-blur)"/>
+
+  <!-- sphere -->
+  <circle cx="690" cy="820" r="166" fill="url(#l-ball)"/>
+  <path d="M556 878 A166 166 0 0 0 846 866 A180 150 0 0 1 556 878 Z" fill="#7E6C59" opacity="0.22"/>
+  <ellipse cx="640" cy="760" rx="62" ry="40" fill="#FFFFFF" opacity="0.5" filter="url(#l-blur)"/>
+
+  <!-- typography -->
+  <g font-family="'Noto Serif SC', 'Songti SC', SimSun, Georgia, serif" fill="#1B1815">
+    <text x="104" y="128" font-size="24" letter-spacing="5" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif">STILL LIFE — IMAGE 02</text>
+    <text x="100" y="352" font-size="148" font-weight="600" letter-spacing="10">光的形状</text>
+    <text x="108" y="422" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="48" fill="#6B5C4D">The Shape of Light</text>
+    <text x="108" y="486" font-size="27" letter-spacing="2" fill="#6B5C4D">午后三点，光替房间画了一条线。</text>
+  </g>
+
+  <!-- red seal -->
+  <g transform="translate(1420 80)">
+    <rect width="84" height="84" fill="#C4492D"/>
+    <text x="42" y="60" text-anchor="middle" fill="#FFF4E7" font-size="46" font-family="'Noto Serif SC', 'Songti SC', SimSun, serif">光</text>
+  </g>
+
+  <text x="106" y="1136" fill="#F7EFE2" font-size="23" letter-spacing="4" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.9">摄影 / 构成 / 2025</text>
+
+  <rect width="1600" height="1200" filter="url(#l-grain)" opacity="0.13" style="mix-blend-mode:multiply"/>
+</svg>

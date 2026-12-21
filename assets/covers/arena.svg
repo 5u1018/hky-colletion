@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">灵感采集簿 — 链接收藏封面</title>
+  <desc id="desc">浅灰绿色背景上排列着深绿、橘红、蓝灰等色块，像一面灵感收集墙，底部写着 ARE.NA。</desc>
+  <defs>
+    <linearGradient id="a-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DDE4D7"/>
+      <stop offset="1" stop-color="#C7D2C2"/>
+    </linearGradient>
+    <linearGradient id="a-green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#46604F"/>
+      <stop offset="1" stop-color="#2C4034"/>
+    </linearGradient>
+    <filter id="a-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.84" numOctaves="3" seed="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+    </filter>
+    <filter id="a-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#243127" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#a-bg)"/>
+
+  <!-- tile wall -->
+  <g filter="url(#a-shadow)">
+    <!-- big green block -->
+    <rect x="88" y="92" width="600" height="470" fill="url(#a-green)"/>
+    <text x="132" y="300" fill="#F1E9D8" font-size="178" font-weight="600" letter-spacing="10" font-family="'Noto Serif SC', 'Songti SC', SimSun, serif">灵感</text>
+    <text x="138" y="370" fill="#E7DCC6" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="50">Collected &amp; kept</text>
+    <line x1="138" y1="420" x2="638" y2="420" stroke="#F1E9D8" stroke-width="1.5" opacity="0.5"/>
+    <text x="138" y="466" fill="#F1E9D8" font-size="23" letter-spacing="4" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.82">CHANNEL 03 / 2024—2026</text>
+    <circle cx="602" cy="476" r="36" fill="#D4674C"/>
+    <path d="M590 476 H614 M604 466 L614 476 L604 486" fill="none" stroke="#F7EFE2" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- top right tiles -->
+    <rect x="712" y="92" width="360" height="220" fill="#D4674C"/>
+    <text x="742" y="160" fill="#FBF1E4" font-size="21" letter-spacing="4" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif">COLOUR / 01</text>
+    <g fill="#FBF1E4" opacity="0.92">
+      <circle cx="800" cy="232" r="42"/><circle cx="892" cy="232" r="42" opacity="0.7"/><circle cx="984" cy="232" r="42" opacity="0.45"/>
+    </g>
+
+    <rect x="1096" y="92" width="416" height="220" fill="#22201C"/>
+    <text x="1126" y="158" fill="#EFE6D6" font-size="21" letter-spacing="4" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif">TYPE / 02</text>
+    <text x="1122" y="274" fill="#EFE6D6" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="132">Ag</text>
+    <text x="1350" y="272" fill="#D4674C" font-family="Georgia, 'Times New Roman', serif" font-size="104">Rr</text>
+
+    <!-- middle row -->
+    <rect x="712" y="336" width="250" height="226" fill="#4B6577"/>
+    <path d="M760 498 C796 420 868 398 920 430 C892 492 834 530 760 498 Z" fill="#E9DFCC" opacity="0.9"/>
+    <path d="M760 498 C808 472 860 450 920 430" fill="none" stroke="#4B6577" stroke-width="5" stroke-linecap="round"/>
+
+    <rect x="986" y="336" width="250" height="226" fill="#EAE0CB"/>
+    <text x="1010" y="380" fill="#22201C" font-size="20" letter-spacing="3" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.7">IMAGE / 03</text>
+    <circle cx="1111" cy="464" r="62" fill="#22201C"/>
+    <circle cx="1136" cy="446" r="62" fill="#D4674C" opacity="0.86"/>
+    <path d="M1018 540 L1072 478 L1114 516 L1154 470 L1204 540 Z" fill="#4B6577"/>
+
+    <rect x="1260" y="336" width="252" height="226" fill="#B9C5B2"/>
+    <text x="1284" y="380" fill="#223026" font-size="20" letter-spacing="3" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.72">NOTE / 04</text>
+    <g fill="#223026" opacity="0.8">
+      <rect x="1286" y="414" width="150" height="5"/>
+      <rect x="1286" y="442" width="196" height="5"/>
+      <rect x="1286" y="470" width="118" height="5"/>
+      <rect x="1286" y="498" width="170" height="5"/>
+    </g>
+    <path d="M1286 534 H1486" stroke="#223026" stroke-width="2" opacity="0.45"/>
+
+    <!-- lower strip -->
+    <rect x="712" y="590" width="800" height="128" fill="#F2EADB"/>
+    <text x="744" y="642" fill="#22201C" font-size="20" letter-spacing="4" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.68">A SMALL DIGITAL GARDEN</text>
+    <text x="742" y="696" fill="#22201C" font-size="36" letter-spacing="1" font-family="'Noto Serif SC', 'Songti SC', SimSun, serif">把喜欢的、想记住的，都放在这里。</text>
+  </g>
+
+  <!-- bottom wordmark -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#22201C">
+    <text x="84" y="1086" font-size="178" letter-spacing="2">ARE.NA</text>
+    <text x="1510" y="1010" text-anchor="end" font-size="23" letter-spacing="4" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.68">LINK 04 / 2026</text>
+    <text x="1510" y="1068" text-anchor="end" font-size="38" letter-spacing="2" font-family="'Noto Serif SC', 'Songti SC', SimSun, serif">灵感采集簿</text>
+    <text x="1510" y="1112" text-anchor="end" font-size="23" letter-spacing="2" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.68">are.na / 外部链接</text>
+  </g>
+
+  <rect width="1600" height="1200" filter="url(#a-grain)" opacity="0.14" style="mix-blend-mode:multiply"/>
+</svg>

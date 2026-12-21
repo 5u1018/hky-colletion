@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">田野笔记：观察的十二种方式 — 文档封面</title>
+  <desc id="desc">暖灰色背景上放着一本米色文档，封面印着红色大数字 12 与标题“田野笔记”。</desc>
+  <defs>
+    <linearGradient id="n-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DED3C2"/>
+      <stop offset="1" stop-color="#C4B49E"/>
+    </linearGradient>
+    <linearGradient id="n-paper" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#FBF6EC"/>
+      <stop offset="1" stop-color="#EFE6D6"/>
+    </linearGradient>
+    <pattern id="n-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#5A4C3D" opacity="0.25"/>
+    </pattern>
+    <filter id="n-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="20" dy="28" stdDeviation="24" flood-color="#3A2E22" flood-opacity="0.34"/>
+    </filter>
+    <filter id="n-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.84" numOctaves="3" seed="21" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1200" fill="url(#n-bg)"/>
+  <rect width="1600" height="1200" fill="url(#n-dots)"/>
+
+  <!-- background type -->
+  <text x="1180" y="1090" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="280" fill="#4B3D2F" opacity="0.08" letter-spacing="8">NOTES</text>
+
+  <!-- document sheet -->
+  <g transform="rotate(-2.5 800 600)" filter="url(#n-shadow)">
+    <rect x="268" y="86" width="1064" height="1030" fill="url(#n-paper)"/>
+    <rect x="268" y="86" width="28" height="1030" fill="#C4492D"/>
+    <line x1="340" y1="150" x2="1280" y2="150" stroke="#2A2620" stroke-width="1.5" opacity="0.5"/>
+    <line x1="340" y1="1042" x2="1280" y2="1042" stroke="#2A2620" stroke-width="1.5" opacity="0.5"/>
+  </g>
+
+  <g transform="rotate(-2.5 800 600)">
+    <g font-family="'Noto Serif SC', 'Songti SC', SimSun, Georgia, serif" fill="#22201C">
+      <text x="340" y="130" font-size="21" letter-spacing="5" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.74">FIELD NOTES — ISSUE 01</text>
+      <text x="1280" y="130" text-anchor="end" font-size="21" letter-spacing="4" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" opacity="0.74">DOCUMENT / 2026</text>
+
+      <!-- big 12 -->
+      <text x="322" y="636" font-family="Georgia, 'Times New Roman', serif" font-size="430" fill="#C4492D" letter-spacing="-14">12</text>
+      <text x="336" y="704" font-size="22" letter-spacing="5" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" fill="#6B5E50">TWELVE WAYS OF SEEING</text>
+
+      <!-- title right of 12 -->
+      <line x1="878" y1="258" x2="878" y2="648" stroke="#22201C" stroke-width="1.5" opacity="0.35"/>
+      <text x="918" y="346" font-size="82" font-weight="600" letter-spacing="5">田野笔记</text>
+      <text x="918" y="456" font-size="62" letter-spacing="4">观察的</text>
+      <text x="918" y="544" font-size="62" letter-spacing="4">十二种方式</text>
+      <text x="920" y="612" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="35" fill="#6B5E50">Field Notes</text>
+
+      <!-- index lines -->
+      <g fill="#22201C" opacity="0.68">
+        <rect x="344" y="812" width="260" height="4"/>
+        <rect x="344" y="842" width="200" height="4"/>
+        <rect x="344" y="872" width="236" height="4"/>
+        <rect x="344" y="902" width="170" height="4"/>
+      </g>
+      <g fill="#C4492D">
+        <circle cx="352" cy="976" r="5"/><circle cx="382" cy="976" r="5"/><circle cx="412" cy="976" r="5"/><circle cx="442" cy="976" r="5"/>
+        <circle cx="472" cy="976" r="5"/><circle cx="502" cy="976" r="5"/><circle cx="532" cy="976" r="5"/><circle cx="562" cy="976" r="5"/>
+        <circle cx="592" cy="976" r="5"/><circle cx="622" cy="976" r="5"/><circle cx="652" cy="976" r="5"/><circle cx="682" cy="976" r="5"/>
+      </g>
+
+      <!-- stamp -->
+      <g transform="translate(1090 852) rotate(-8)">
+        <circle cx="0" cy="0" r="96" fill="none" stroke="#C4492D" stroke-width="5"/>
+        <circle cx="0" cy="0" r="82" fill="none" stroke="#C4492D" stroke-width="2"/>
+        <text x="0" y="-12" text-anchor="middle" font-size="29" fill="#C4492D" letter-spacing="4">黄可怡</text>
+        <text x="0" y="28" text-anchor="middle" font-size="25" fill="#C4492D" letter-spacing="3">作品文档</text>
+        <text x="0" y="58" text-anchor="middle" font-size="18" fill="#C4492D" letter-spacing="4" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif">2026</text>
+      </g>
+
+      <text x="1280" y="1022" text-anchor="end" font-size="21" fill="#5E5244" letter-spacing="3" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif">04 PAGES / PDF</text>
+    </g>
+  </g>
+
+  <rect width="1600" height="1200" filter="url(#n-grain)" opacity="0.14" style="mix-blend-mode:multiply"/>
+</svg>

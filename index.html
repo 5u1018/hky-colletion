@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F4F0E8">
+  <title>黄可怡 · 作品集</title>
+  <meta name="description" content="黄可怡的个人作品集，收录影像、图像、链接与文档作品。">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#works">跳到作品档案</a>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="回到首页">
+        <span class="brand-mark" id="brandMark" aria-hidden="true">黄</span>
+        <span class="brand-text">
+          <strong id="brandName">黄可怡</strong>
+          <small>作品集 / PORTFOLIO</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#works">作品</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="btn btn-ink btn-sm header-add" id="openAdminBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span>收录作品</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero container" id="top">
+      <div class="hero-meta reveal">
+        <span>PORTFOLIO — VOL. 01</span>
+        <span class="hero-meta-mid" id="heroRole">创作者 · 记录者</span>
+        <span id="heroPeriod">2024 — 2026</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="eyebrow-line" aria-hidden="true"></span>HUANG KEYI / SELECTED WORKS</p>
+          <h1 class="hero-title reveal">
+            <span class="hero-name" id="heroName">黄可怡</span>
+            <span class="hero-name-en" id="heroEnglish">Huang Keyi</span>
+          </h1>
+          <p class="hero-bio reveal" id="heroBio">把每一次提交，整理成一份可以翻阅的档案。</p>
+          <div class="hero-actions reveal">
+            <a href="#works" class="btn btn-ink">
+              浏览作品
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0-5-5m5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#about" class="btn btn-ghost">关于这份档案</a>
+          </div>
+        </div>
+
+        <aside class="hero-feature reveal" id="heroFeature" aria-label="本期精选作品"></aside>
+      </div>
+
+      <dl class="hero-stats reveal" id="heroStats"></dl>
+    </section>
+
+    <!-- ============ WORKS ============ -->
+    <section class="works-section container" id="works">
+      <header class="section-head">
+        <div class="section-label"><span class="section-no">01</span><span>作品档案 / ARCHIVE</span></div>
+        <div class="section-head-row">
+          <h2 class="section-title">精选作品<span class="title-dot">.</span></h2>
+          <p class="section-note">按媒介筛选，点击任意作品查看详情。</p>
+        </div>
+      </header>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按作品类型筛选"></div>
+      <div class="works-grid" id="worksGrid" aria-live="polite"></div>
+      <div class="works-empty" id="worksEmpty" hidden>
+        <span class="empty-glyph" aria-hidden="true">空</span>
+        <h3 id="emptyTitle">这个分类还没有作品</h3>
+        <p id="emptyText">把第一件作品收录进来，这里就会热闹起来。</p>
+        <button class="btn btn-ink" id="emptyAddBtn" type="button">＋ 收录一件作品</button>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-left">
+          <div class="section-label"><span class="section-no">02</span><span>关于 / ABOUT</span></div>
+          <h2 class="about-statement reveal">记录，<br>是为了看见<br><em>走过的路。</em></h2>
+          <div class="about-seal reveal" aria-hidden="true"><span>可</span><span>怡</span></div>
+        </div>
+        <div class="about-right">
+          <p class="about-lead reveal" id="aboutLead">你好，我是黄可怡。</p>
+          <p class="reveal">这里收录我提交过的影像、图像、链接与文档作品。它们按时间与媒介归档，记录每一次表达，也记录我正在成为的样子。</p>
+          <p class="reveal">我相信克制一点的力量：不把画面填满，不急着下结论，让光线、文字与留白自己说话。这份档案会持续更新，欢迎常来翻阅。</p>
+          <dl class="about-facts reveal">
+            <div><dt>姓名</dt><dd id="factName">黄可怡</dd></div>
+            <div><dt>收录媒介</dt><dd>影像 / 图像 / 链接 / 文档</dd></div>
+            <div><dt>状态</dt><dd><span class="status-dot" aria-hidden="true"></span>持续更新中</dd></div>
+            <div><dt>联系</dt><dd><a id="factEmail" href="mailto:hello@example.com">hello@example.com</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-main">
+        <div class="footer-lead reveal">
+          <p class="footer-eyebrow">LET'S KEEP IN TOUCH</p>
+          <h2 class="footer-title">有新的作品，<br>就继续<em>记录。</em></h2>
+        </div>
+        <div class="footer-contact reveal">
+          <p>如果你喜欢这里的某件作品，<br>或想一起做点什么，欢迎写信给我。</p>
+          <a class="footer-email" id="footerEmail" href="mailto:hello@example.com">hello@example.com
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <div class="footer-actions">
+            <button class="btn btn-light" id="copyEmailBtn" type="button">复制邮箱</button>
+            <a class="btn btn-outline-light" href="#top">回到顶部 ↑</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="yearNow">2026</span> 黄可怡. 保留所有权利.</span>
+        <span class="footer-motto">用作品说话 / MADE WITH CARE</span>
+        <button class="footer-manage" id="footerAdminBtn" type="button">管理作品</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ WORK DETAIL DIALOG ============ -->
+  <dialog class="work-dialog" id="workDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-shell">
+      <button class="icon-btn dialog-close" id="dialogClose" type="button" aria-label="关闭作品详情">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+      <div class="dialog-media" id="dialogMedia"></div>
+      <div class="dialog-info" id="dialogInfo"></div>
+    </div>
+  </dialog>
+
+  <!-- ============ ADMIN DRAWER ============ -->
+  <div class="drawer-layer" id="adminLayer" hidden>
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <aside class="drawer" id="adminDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" tabindex="-1">
+      <header class="drawer-head">
+        <div>
+          <p class="drawer-eyebrow">PORTFOLIO MANAGER</p>
+          <h2 id="drawerTitle">管理作品</h2>
+        </div>
+        <button class="icon-btn" id="drawerClose" type="button" aria-label="关闭管理面板">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+
+      <div class="drawer-tabs" role="tablist" aria-label="管理面板">
+        <button class="drawer-tab is-active" data-tab="add" role="tab" aria-selected="true" id="tabAdd" type="button">收录作品</button>
+        <button class="drawer-tab" data-tab="manage" role="tab" aria-selected="false" id="tabManage" type="button">已有作品 <span class="tab-count" id="manageCount">0</span></button>
+        <button class="drawer-tab" data-tab="profile" role="tab" aria-selected="false" id="tabProfile" type="button">基本资料</button>
+      </div>
+
+      <div class="drawer-body" id="drawerBody">
+        <!-- ===== TAB: ADD / EDIT ===== -->
+        <section class="tab-panel is-active" id="panel-add" role="tabpanel" aria-labelledby="tabAdd">
+          <form id="workForm" class="work-form" novalidate>
+            <input type="hidden" id="editId">
+            <div class="form-row">
+              <label for="workTitle">作品名称 <span class="req">*</span></label>
+              <input id="workTitle" type="text" maxlength="40" placeholder="例如：午后的窗" autocomplete="off">
+              <p class="field-error" data-error-for="workTitle"></p>
+            </div>
+
+            <fieldset class="form-row">
+              <legend>作品类型</legend>
+              <div class="type-picker" id="typePicker">
+                <label class="type-option">
+                  <input type="radio" name="category" value="video" checked>
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9.2v5.6l4.6-2.8L10 9.2Z" fill="currentColor"/></svg>影像</span>
+                </label>
+                <label class="type-option">
+                  <input type="radio" name="category" value="image">
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8.6" cy="9.6" r="1.5" fill="currentColor"/><path d="m4.5 17 4.8-4.6 3.5 3.4 2.8-2.6 4 3.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>图像</span>
+                </label>
+                <label class="type-option">
+                  <input type="radio" name="category" value="link">
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.2 13.8a4 4 0 0 0 5.6 0l3-3a4 4 0 0 0-5.6-5.6l-1.4 1.4M13.8 10.2a4 4 0 0 0-5.6 0l-3 3a4 4 0 0 0 5.6 5.6l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>链接</span>
+                </label>
+                <label class="type-option">
+                  <input type="radio" name="category" value="document">
+                  <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h7l4 4v13h-11v-17Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M13.5 3.5v4h4M9.5 12h5M9.5 15.5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>文档</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label for="workYear">年份</label>
+                <input id="workYear" type="text" inputmode="numeric" maxlength="4" placeholder="2026" autocomplete="off">
+                <p class="field-error" data-error-for="workYear"></p>
+              </div>
+              <div class="form-row">
+                <label for="workRole">身份 / 角色</label>
+                <input id="workRole" type="text" maxlength="24" placeholder="摄影 / 剪辑 / 独立创作" autocomplete="off">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="label-line">
+                <label for="workDesc">作品说明</label>
+                <span class="field-hint" id="descCount">0 / 160</span>
+              </div>
+              <textarea id="workDesc" rows="3" maxlength="160" placeholder="用一两句话介绍这件作品。"></textarea>
+            </div>
+
+            <div class="form-row">
+              <label for="workTags">标签</label>
+              <input id="workTags" type="text" maxlength="60" placeholder="用逗号分隔，如：短片, 实验, 2026" autocomplete="off">
+            </div>
+
+            <div class="form-divider"><span>作品内容</span><span class="req">*</span></div>
+            <p class="field-error source-error" data-error-for="source"></p>
+
+            <!-- video source -->
+            <div class="source-block" data-source="video">
+              <div class="form-row">
+                <div class="label-line">
+                  <span class="label-text">视频来源</span>
+                  <div class="seg-control" role="group" aria-label="视频来源方式">
+                    <button type="button" class="seg-btn is-active" data-mode="upload" data-group="video">上传视频</button>
+                    <button type="button" class="seg-btn" data-mode="url" data-group="video">视频链接</button>
+                  </div>
+                </div>
+                <div class="source-pane" data-pane="video-upload">
+                  <label class="file-drop" for="videoFile">
+                    <input class="file-input" id="videoFile" type="file" accept="video/*">
+                    <span class="file-drop-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7.5v9l7.5-4.5L9 7.5Z" fill="currentColor"/></svg></span>
+                    <span class="file-drop-text"><strong>选择视频文件</strong><small>MP4 / WebM / MOV，建议 100MB 以内</small></span>
+                    <span class="file-name" id="videoFileName"></span>
+                  </label>
+                </div>
+                <div class="source-pane" data-pane="video-url" hidden>
+                  <input id="videoUrl" type="url" placeholder="https://.../video.mp4 或视频页面链接" autocomplete="off">
+                  <p class="field-hint">支持 MP4 / WebM 直链，以及 B 站、YouTube 视频页面链接。</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- image source -->
+            <div class="source-block" data-source="image" hidden>
+              <div class="form-row">
+                <div class="label-line">
+                  <span class="label-text">图片来源</span>
+                  <div class="seg-control" role="group" aria-label="图片来源方式">
+                    <button type="button" class="seg-btn is-active" data-mode="upload" data-group="image">上传图片</button>
+                    <button type="button" class="seg-btn" data-mode="url" data-group="image">图片链接</button>
+                  </div>
+                </div>
+                <div class="source-pane" data-pane="image-upload">
+                  <label class="file-drop" for="imageFile">
+                    <input class="file-input" id="imageFile" type="file" accept="image/*">
+                    <span class="file-drop-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8.6" cy="9.6" r="1.4" fill="currentColor"/><path d="m5 16.5 4.5-4.2 3.2 3 2.6-2.4 3.7 3.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+                    <span class="file-drop-text"><strong>选择图片文件</strong><small>JPG / PNG / WebP / GIF / SVG，建议 10MB 以内</small></span>
+                    <span class="file-name" id="imageFileName"></span>
+                  </label>
+                </div>
+                <div class="source-pane" data-pane="image-url" hidden>
+                  <input id="imageUrl" type="url" placeholder="https://example.com/image.jpg" autocomplete="off">
+                  <p class="field-hint">图片会同时作为作品原图与封面使用。</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- link source -->
+            <div class="source-block" data-source="link" hidden>
+              <div class="form-row">
+                <label for="linkUrl">链接地址 <span class="req">*</span></label>
+                <input id="linkUrl" type="url" placeholder="https://example.com" autocomplete="off">
+                <p class="field-hint">请填写完整的 http:// 或 https:// 地址。</p>
+              </div>
+              <div class="form-row">
+                <label for="linkName">链接名称（可选）</label>
+                <input id="linkName" type="text" maxlength="30" placeholder="例如：Typewolf" autocomplete="off">
+              </div>
+            </div>
+
+            <!-- document source -->
+            <div class="source-block" data-source="document" hidden>
+              <div class="form-row">
+                <div class="label-line">
+                  <span class="label-text">文档来源</span>
+                  <div class="seg-control" role="group" aria-label="文档来源方式">
+                    <button type="button" class="seg-btn is-active" data-mode="upload" data-group="document">上传文档</button>
+                    <button type="button" class="seg-btn" data-mode="url" data-group="document">文档链接</button>
+                  </div>
+                </div>
+                <div class="source-pane" data-pane="document-upload">
+                  <label class="file-drop" for="documentFile">
+                    <input class="file-input" id="documentFile" type="file" accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.txt,.md,application/pdf">
+                    <span class="file-drop-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5h6.5l3.5 3.5v13.5H7V3.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M13.5 3.5V7H17M9.5 12h5M9.5 15.5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+                    <span class="file-drop-text"><strong>选择文档文件</strong><small>PDF / Word / PPT / Excel / TXT，建议 50MB 以内</small></span>
+                    <span class="file-name" id="documentFileName"></span>
+                  </label>
+                </div>
+                <div class="source-pane" data-pane="document-url" hidden>
+                  <input id="documentUrl" type="url" placeholder="https://example.com/file.pdf" autocomplete="off">
+                  <p class="field-hint">PDF 直链可在线预览，其他链接会以「打开文档」方式展示。</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-divider"><span>封面（可选）</span></div>
+            <div class="form-row">
+              <div class="label-line">
+                <label for="coverFile">封面图片</label>
+                <span class="field-hint">留空会自动生成</span>
+              </div>
+              <div class="cover-picker">
+                <label class="file-drop is-compact" for="coverFile">
+                  <input class="file-input" id="coverFile" type="file" accept="image/*">
+                  <span class="file-drop-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m5 16.5 4.5-4.2 3.2 3 2.6-2.4 3.7 3.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+                  <span class="file-drop-text"><strong>选择封面</strong></span>
+                  <span class="file-name" id="coverFileName"></span>
+                </label>
+                <input id="coverUrl" type="url" placeholder="或粘贴封面图片链接" aria-label="封面图片链接" autocomplete="off">
+              </div>
+              <p class="field-error" data-error-for="cover"></p>
+              <p class="field-hint" id="coverHint">图像默认使用原图，视频自动截取首帧，链接与文档会生成设计封面。</p>
+            </div>
+
+            <div class="form-row">
+              <label class="check-line" for="workFeatured">
+                <input type="checkbox" id="workFeatured">
+                <span class="check-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>设为精选，展示在首页「本期精选」</span>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-ghost" id="cancelEditBtn" hidden>取消编辑</button>
+              <button type="submit" class="btn btn-ink btn-grow" id="submitWorkBtn">收录到作品集</button>
+            </div>
+            <p class="form-note">作品与文件保存在当前浏览器中，换设备或清除浏览器数据后不会同步。</p>
+          </form>
+        </section>
+
+        <!-- ===== TAB: MANAGE ===== -->
+        <section class="tab-panel" id="panel-manage" role="tabpanel" aria-labelledby="tabManage" hidden>
+          <p class="panel-intro">用箭头调整展示顺序；点击星标切换精选；删除后无法恢复。</p>
+          <ul class="manage-list" id="manageList"></ul>
+          <div class="manage-foot">
+            <button type="button" class="text-btn danger" id="resetBtn">恢复示例作品</button>
+            <span class="manage-hint">恢复示例会清除你添加的所有作品与上传文件。</span>
+          </div>
+        </section>
+
+        <!-- ===== TAB: PROFILE ===== -->
+        <section class="tab-panel" id="panel-profile" role="tabpanel" aria-labelledby="tabProfile" hidden>
+          <p class="panel-intro">修改后会立即更新首页、关于与联系区域。</p>
+          <form id="profileForm" class="work-form" novalidate>
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label for="profileName">姓名</label>
+                <input id="profileName" type="text" maxlength="12" autocomplete="off">
+              </div>
+              <div class="form-row">
+                <label for="profileEnglish">英文名 / 拼音</label>
+                <input id="profileEnglish" type="text" maxlength="30" autocomplete="off">
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="profileRole">身份关键词</label>
+              <input id="profileRole" type="text" maxlength="24" placeholder="创作者 · 记录者" autocomplete="off">
+            </div>
+            <div class="form-row">
+              <label for="profileBio">首页一句话简介</label>
+              <textarea id="profileBio" rows="2" maxlength="60"></textarea>
+            </div>
+            <div class="form-row">
+              <label for="profileAbout">关于页开头</label>
+              <input id="profileAbout" type="text" maxlength="40" autocomplete="off">
+            </div>
+            <div class="form-row">
+              <label for="profileEmail">联系邮箱</label>
+              <input id="profileEmail" type="email" maxlength="60" placeholder="hello@example.com" autocomplete="off">
+              <p class="field-error" data-error-for="profileEmail"></p>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-ink btn-grow">保存资料</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
