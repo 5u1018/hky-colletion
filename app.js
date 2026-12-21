@@ -31,7 +31,7 @@
     role: "创作者 · 记录者",
     bio: "把每一次提交，整理成一份可以翻阅的档案。",
     aboutLead: "你好，我是黄可怡。",
-    email: "hello@example.com"
+    email: "1811257989@qq.com"
   };
 
   const DEFAULT_WORKS = [
@@ -42,7 +42,7 @@
       year: "2026",
       role: "导演 / 剪辑",
       description: "花开的过程被放慢成十秒。一次关于时间、耐心与微小变化的实验影像。",
-      cover: "assets/covers/moment.svg",
+      cover: "assets/covers/moment-01.jpg",
       src: "assets/videos/moment.mp4",
       fileName: "moment.mp4",
       mime: "video/mp4",
